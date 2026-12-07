@@ -1,3 +1,4 @@
+import { TableInput } from "../components/TableInput";
 // import { Table } from "@sanity/icons"; // Removed because 'Table' does not exist in '@sanity/icons'
 import { defineArrayMember, defineField, defineType } from "sanity";
 
@@ -5,6 +6,7 @@ export const tableType = defineType({
   name: "table",
   title: "Table",
   type: "document",
+  components: { input: TableInput },
   // icon: Table, // Removed because 'Table' does not exist in '@sanity/icons'
   fields: [
     defineField({
@@ -31,6 +33,7 @@ export const tableType = defineType({
     defineField({
       name: "headers",
       title: "Table Headers",
+      hidden: true,
       type: "array",
       of: [
         defineArrayMember({
@@ -44,6 +47,7 @@ export const tableType = defineType({
     defineField({
       name: "rows",
       title: "Table Rows",
+      hidden: true,
       type: "array",
       of: [
         defineArrayMember({
