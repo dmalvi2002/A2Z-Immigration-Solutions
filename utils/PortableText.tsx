@@ -71,11 +71,11 @@ const components: Partial<PortableTextReactComponents> = {
     },
   },
   block: {
-    // Handle different block styles with improved overflow handling
+    // Keep the original typography of older posts while reserving H1 for the title.
     h1: ({ children }) => (
-      <h1 className="overflow-wrap-anywhere my-4 max-w-full break-words text-4xl font-bold">
+      <h2 className="legacy-post-heading overflow-wrap-anywhere my-4 max-w-full break-words text-4xl font-bold">
         {children}
-      </h1>
+      </h2>
     ),
     h2: ({ children }) => (
       <h2 className="overflow-wrap-anywhere my-3 max-w-full break-words text-3xl font-bold">

@@ -26,9 +26,9 @@ const OtherSupport = () => {
     <section className="bg-gradient-to-b from-slate-50 to-slate-100 py-10 ">
       <div className="container mx-auto px-4">
         <div className="mb-16 text-center">
-          <h2 className="mb-4 bg-gradient-to-r from-sky-500 to-sky-800 bg-clip-text text-3xl font-bold text-transparent sm:text-3xl md:text-4xl lg:text-5xl"><PageText field="heading">
+          <h1 className="mb-4 bg-gradient-to-r from-sky-500 to-sky-800 bg-clip-text text-3xl font-bold text-transparent sm:text-3xl md:text-4xl lg:text-5xl"><PageText field="heading">
             Support Services
-          </PageText></h2>
+          </PageText></h1>
           <p className="mx-auto max-w-3xl text-lg text-slate-600 "><PageText field="introduction">
             Comprehensive assistance tailored to your unique needs. Explore our
             range of specialised support options.
@@ -89,9 +89,9 @@ const OtherSupport = () => {
                       <div className="relative h-72 w-full">
                         <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/70 to-transparent" />
                         <div className="absolute bottom-6 left-6 z-20 text-white">
-                          <h3 className="text-3xl font-bold">
+                          <h2 className="text-3xl font-bold">
                             {tab.content.heading}
-                          </h3>
+                          </h2>
                         </div>
                         <div className="relative h-full w-full">
                           <Image
@@ -153,9 +153,9 @@ const OtherSupport = () => {
                                     className="flex w-full items-center justify-between bg-slate-50 px-6 py-4 text-left transition-colors hover:bg-slate-100 "
                                     onClick={() => toggleSection(sectionIndex)}
                                   >
-                                    <h4 className="text-lg font-semibold text-slate-800 ">
+                                    <h3 className="text-lg font-semibold text-slate-800 ">
                                       {section.title}
-                                    </h4>
+                                    </h3>
                                     <svg
                                       className={`h-5 w-5 transform text-slate-500 transition-transform  ${
                                         expandedSections.includes(sectionIndex)
@@ -252,9 +252,9 @@ const OtherSupport = () => {
                                   </svg>
                                 </div>
                               </div>
-                              <h4 className="mb-2 text-xl font-semibold text-slate-800 ">
+                              <h3 className="mb-2 text-xl font-semibold text-slate-800 ">
                                 {feature.title}
-                              </h4>
+                              </h3>
                               <p className="text-slate-600 ">
                                 {feature.description}
                               </p>
@@ -267,9 +267,9 @@ const OtherSupport = () => {
                           <div className="rounded-xl bg-gradient-to-br from-sky-50 to-sky-50 p-6 ">
                             {tab.content.callToAction && (
                               <>
-                                <h4 className="mb-3 text-xl font-bold text-sky-800 ">
+                                <h3 className="mb-3 text-xl font-bold text-sky-800 ">
                                   {tab.content.callToAction.title}
-                                </h4>
+                                </h3>
                                 <p className="mb-4 text-slate-600 ">
                                   {tab.content.callToAction.description}
                                 </p>

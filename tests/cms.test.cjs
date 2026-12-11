@@ -10,6 +10,23 @@ function load(file, dependencies = {}) {
   return result.exports;
 }
 const {buildMetadata, absoluteUrl, safeJsonLd, customJsonLd, isSitemapEntry, imageUrl} = load('sanity/lib/seo.ts');
+test('blog bodies reserve H1 for the title and preserve legacy heading styles', () => {
+  const {createElement} = require('react');
+  const {renderToStaticMarkup} = require('react-dom/server');
+  const {PortableText} = load('utils/PortableText.tsx', {
+    '@/sanity/lib/image': {},
+    '@/components/Blog/lib/TableComponent': {},
+  });
+  const value = ['h1', 'h2', 'h3'].map(style => ({
+    _type: 'block', _key: style, style, markDefs: [],
+    children: [{_type: 'span', _key: 'text', text: style, marks: []}],
+  }));
+  const html = renderToStaticMarkup(createElement(PortableText, {value}));
+  assert.doesNotMatch(html, /<h1\b/);
+  assert.match(html, /<h2 class="legacy-post-heading [^"]*">h1<\/h2>/);
+  assert.match(html, /<h2 class="overflow-wrap-anywhere [^"]*">h2<\/h2>/);
+  assert.match(html, /<h3 [^>]*>h3<\/h3>/);
+});
 test('legacy post needs no SEO fields and retains its canonical URL', () => {
   const result = buildMetadata({path: '/blog/existing-slug', title: 'Existing article', description: 'Existing excerpt', seo: null});
   assert.equal(result.title.absolute, 'Existing article');

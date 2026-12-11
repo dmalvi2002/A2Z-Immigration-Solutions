@@ -12,9 +12,9 @@ const DesktopVisaSteps: React.FC = () => {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, ease: "easeOut" }}
       >
-        <h1 className="mb-12 inline-block bg-gradient-to-r from-[#459ed2] via-[#0383c8] to-[#0c7cb0] bg-clip-text text-center text-3xl font-bold text-transparent sm:text-3xl md:text-4xl lg:text-5xl">
+        <h2 className="mb-12 inline-block bg-gradient-to-r from-[#459ed2] via-[#0383c8] to-[#0c7cb0] bg-clip-text text-center text-3xl font-bold text-transparent sm:text-3xl md:text-4xl lg:text-5xl">
           Steps of Visa
-        </h1>
+        </h2>
       </motion.div>
 
       <div className="bg-sky-200 px-4 py-0">
@@ -39,9 +39,9 @@ const DesktopVisaSteps: React.FC = () => {
 
           {/* Right side - steps content */}
           <div className="items-right justify-right mt-8 flex w-full flex-col py-10 md:mt-0 md:w-3/4">
-            <h2 className="mb-6 text-center text-lg font-semibold md:text-left">
+            <h3 className="mb-6 text-center text-lg font-semibold md:text-left">
               STEP BY STEP PROCESS
-            </h2>
+            </h3>
 
             <div className="space-y-4">
               <div className="group rounded-lg bg-white p-4 shadow-md transition-all duration-300 hover:scale-105 hover:transform hover:bg-sky-50 hover:shadow-md">

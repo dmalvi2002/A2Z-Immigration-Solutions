@@ -254,8 +254,8 @@ const HeroMobile: React.FC = () => {
               ))}
             </motion.div>
 
-            <motion.div variants={itemVariants} className="relative">
-              <h1 className="text-2xl font-bold text-sky-900 sm:text-3xl md:text-4xl lg:text-5xl">
+            <h1>
+              <motion.span variants={itemVariants} className="relative block text-2xl font-bold text-sky-900 sm:text-3xl md:text-4xl lg:text-5xl">
                 <motion.span
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
@@ -267,14 +267,14 @@ const HeroMobile: React.FC = () => {
                 >
                   Sponsor Licence
                 </motion.span>
-              </h1>
-            </motion.div>
-            <motion.h2
-              variants={itemVariants}
-              className=" mb-3 text-2xl font-medium text-sky-900 sm:text-3xl md:text-4xl lg:text-5xl"
-            >
-              & Work Permit
-            </motion.h2>
+              </motion.span>{" "}
+              <motion.span
+                variants={itemVariants}
+                className="block mb-3 text-2xl font-medium text-sky-900 sm:text-3xl md:text-4xl lg:text-5xl"
+              >
+                &amp; Work Permit
+              </motion.span>
+            </h1>
 
             <motion.div
               variants={itemVariants}

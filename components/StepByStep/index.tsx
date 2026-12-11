@@ -424,7 +424,7 @@ const StepByStep = () => {
               transition={{ duration: 8, repeat: Infinity }}
             />
 
-            <motion.h1
+            <motion.h2
               className="relative mb-6 text-3xl font-black tracking-tight text-gray-900 md:text-4xl lg:text-6xl"
               initial={{ y: 50, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
@@ -436,7 +436,7 @@ const StepByStep = () => {
                 </span>
                 <UnderlineAnimation />
               </span>
-            </motion.h1>
+            </motion.h2>
 
             <motion.p
               className="mx-auto mb-8 max-w-2xl text-xl text-gray-600"

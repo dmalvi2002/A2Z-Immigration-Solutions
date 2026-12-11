@@ -19,9 +19,9 @@ const SponsorBanner: React.FC = () => {
     <div className="font-sans mx-auto flex max-w-7xl flex-col-reverse items-center justify-between p-6 md:flex-row md:gap-8 md:p-10 2xl:px-0">
       <div className="mb-0 mt-10 w-full md:mb-0 md:mt-0 md:w-1/2 md:pr-10">
         <h1 className="mb-6 text-3xl font-bold leading-tight text-[#0096c7] sm:text-3xl md:text-4xl lg:text-5xl"><PageText field="heading">
-          How Sponsor Licence
+          How Sponsor Licence{" "}
           <br />
-          Will Help to Stay Ahead
+          Will Help to Stay Ahead{" "}
           <br />
           of the Game?
         </PageText></h1>

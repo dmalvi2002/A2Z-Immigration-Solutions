@@ -95,9 +95,9 @@ const PricingPackages: React.FC<PricingPackagesProps> = ({ packages }) => {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, ease: "easeOut" }}
       >
-        <h1 className="mb-12 inline-block bg-gradient-to-r from-[#459ed2] via-[#0383c8] to-[#0c7cb0] bg-clip-text pb-2 text-center text-3xl font-bold text-transparent sm:text-3xl md:text-4xl lg:text-5xl">
+        <h2 className="mb-12 inline-block bg-gradient-to-r from-[#459ed2] via-[#0383c8] to-[#0c7cb0] bg-clip-text pb-2 text-center text-3xl font-bold text-transparent sm:text-3xl md:text-4xl lg:text-5xl">
           Our Packages
-        </h1>
+        </h2>
       </motion.div>
 
       <motion.div
@@ -148,7 +148,7 @@ const PricingPackages: React.FC<PricingPackagesProps> = ({ packages }) => {
                   transition: { duration: 0.2 },
                 }}
               >
-                <motion.h2
+                <motion.h3
                   className="text-2xl font-bold sm:text-3xl"
                   style={{ color: pkg.text }}
                   animate={{
@@ -165,7 +165,7 @@ const PricingPackages: React.FC<PricingPackagesProps> = ({ packages }) => {
                   }}
                 >
                   {pkg.name}
-                </motion.h2>
+                </motion.h3>
               </motion.div>
               <div className="z-999 bg-white">
                 {/* Package Content */}
@@ -193,7 +193,7 @@ const PricingPackages: React.FC<PricingPackagesProps> = ({ packages }) => {
                       }`}
                     >
                       <div className="mb-4">
-                        <h3 className="mb-3 font-medium">Features</h3>
+                        <h4 className="mb-3 font-medium">Features</h4>
                         <ul className="space-y-1">
                           {pkg.features.map((feature, idx) => (
                             <motion.li

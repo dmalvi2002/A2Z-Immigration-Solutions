@@ -83,11 +83,11 @@
   @apply mb-3 text-lg !font-semibold leading-tight text-black  sm:text-xl;
 }
 
-.blog-details h1 {
+.blog-details .legacy-post-heading {
   @apply mb-4 text-3xl !font-bold !leading-tight text-black  sm:text-4xl md:text-[45px] lg:text-4xl xl:text-[45px];
 }
-.blog-details h2 strong,
-.blog-details h2 {
+.blog-details h2:where(:not(.legacy-post-heading)) strong,
+.blog-details h2:where(:not(.legacy-post-heading)) {
   @apply mb-4 text-[26px] !font-bold !leading-tight text-black  sm:text-3xl md:text-4xl;
 }
 

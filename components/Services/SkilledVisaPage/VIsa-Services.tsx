@@ -223,14 +223,14 @@ const VisaServices: React.FC = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
         >
-          <motion.h1
+          <motion.h2
             className="mb-6 text-3xl font-bold text-[#0e9dcc] sm:text-3xl md:text-4xl lg:text-5xl "
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.1 }}
           >
             Our Other Services
-          </motion.h1>
+          </motion.h2>
         </motion.div>
 
         {/* Cards Section */}
@@ -254,9 +254,9 @@ const VisaServices: React.FC = () => {
                 <div className="mr-3 rounded-md transition-colors duration-300">
                   <img src={service.icon} alt={service.title} />
                 </div>
-                <h2 className="text-xl font-semibold text-gray-800">
+                <h3 className="text-xl font-semibold text-gray-800">
                   {service.title}
-                </h2>
+                </h3>
               </div>
 
               <motion.p

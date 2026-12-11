@@ -386,8 +386,8 @@ const HeroDesktop: React.FC = () => {
               <span className="inline-block">n</span>
             </motion.div>
 
-            <motion.div variants={itemVariants} className="relative mb-3">
-              <h1 className="text-3xl font-bold text-[#1DA1C9] sm:text-4xl md:text-5xl  xl:text-6xl">
+            <h1>
+              <motion.span variants={itemVariants} className="relative block mb-3 text-3xl font-bold text-[#1DA1C9] sm:text-4xl md:text-5xl  xl:text-6xl">
                 <motion.span
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
@@ -402,27 +402,15 @@ const HeroDesktop: React.FC = () => {
                 >
                   Sponsor Licence
                 </motion.span>
-              </h1>
-              {/* <motion.div
-                className="absolute -left-4 -top-4 h-16 w-16 rounded-full bg-gradient-to-br from-yellow-200 to-yellow-400 opacity-20"
-                animate={{
-                  scale: [1, 1.2, 1],
-                  rotate: [0, 10, -10, 0],
-                }}
-                transition={{
-                  duration: 5,
-                  repeat: Infinity,
-                  repeatType: "mirror",
-                }}
-              /> */}
-            </motion.div>
+              </motion.span>{" "}
 
-            <motion.h2
-              variants={itemVariants}
-              className="mb-6 text-xl font-bold text-sky-800  sm:text-2xl md:text-3xl xl:text-4xl"
-            >
-              & Work Permit
-            </motion.h2>
+              <motion.span
+                variants={itemVariants}
+                className="block mb-6 text-xl font-bold text-sky-800  sm:text-2xl md:text-3xl xl:text-4xl"
+              >
+                &amp; Work Permit
+              </motion.span>
+            </h1>
 
             <motion.div variants={itemVariants} className="relative mb-8">
               <p className="text-base text-gray-600 sm:text-lg">
@@ -718,7 +706,7 @@ const HeroDesktop: React.FC = () => {
                 {/* Responsive content layout - stacked on mobile, side-by-side on larger screens */}
                 <div className="relative z-10 flex min-h-[236px] flex-col sm:flex-row">
                   <div className="flex flex-1 flex-col pr-1">
-                    <motion.h3
+                    <motion.h2
                       initial={{ opacity: 0, x: -20 }}
                       animate={{ opacity: 1, x: 0 }}
                       transition={{ delay: 0.1 }}
@@ -729,7 +717,7 @@ const HeroDesktop: React.FC = () => {
                       }}
                     >
                       {tabContents[activeTab].title}
-                    </motion.h3>
+                    </motion.h2>
 
                     <motion.p
                       initial={{ opacity: 0, x: -20 }}
